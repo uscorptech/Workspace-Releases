@@ -1,4 +1,4 @@
-# Workspace 1.3.9 · Uscorp Tech
+# Workspace 1.4.0 · Uscorp Tech
 
 Windows 10–11 x64, gratuito proprietario. Quattro app indipendenti e un gestore unico, senza account obbligatorio per i documenti.
 
@@ -8,11 +8,11 @@ Windows 10–11 x64, gratuito proprietario. Quattro app indipendenti e un gestor
 
 | App | Download |
 | --- | --- |
-| Workspace | [Scarica 1.3.9](https://github.com/uscorptech/Workspace-Releases/releases/download/v1.3.9/Uscorp-Workspace-Setup-1.3.9.exe) |
-| Write | [Scarica 1.3.9](https://github.com/uscorptech/Workspace-Releases/releases/download/v1.3.9/Uscorp-Write-Setup-1.3.9.exe) |
-| Cells | [Scarica 1.3.9](https://github.com/uscorptech/Workspace-Releases/releases/download/v1.3.9/Uscorp-Cells-Setup-1.3.9.exe) |
-| Slides | [Scarica 1.3.9](https://github.com/uscorptech/Workspace-Releases/releases/download/v1.3.9/Uscorp-Slides-Setup-1.3.9.exe) |
-| Folio | [Scarica 1.3.9](https://github.com/uscorptech/Workspace-Releases/releases/download/v1.3.9/Uscorp-Folio-Setup-1.3.9.exe) |
+| Workspace | [Scarica 1.4.0](https://github.com/uscorptech/Workspace-Releases/releases/download/v1.4.0/Uscorp-Workspace-Setup-1.4.0.exe) |
+| Write | [Scarica 1.4.0](https://github.com/uscorptech/Workspace-Releases/releases/download/v1.4.0/Uscorp-Write-Setup-1.4.0.exe) |
+| Cells | [Scarica 1.4.0](https://github.com/uscorptech/Workspace-Releases/releases/download/v1.4.0/Uscorp-Cells-Setup-1.4.0.exe) |
+| Slides | [Scarica 1.4.0](https://github.com/uscorptech/Workspace-Releases/releases/download/v1.4.0/Uscorp-Slides-Setup-1.4.0.exe) |
+| Folio | [Scarica 1.4.0](https://github.com/uscorptech/Workspace-Releases/releases/download/v1.4.0/Uscorp-Folio-Setup-1.4.0.exe) |
 
 Interfaccia con comandi finestra integrati, ribbon adattivo e SOFI dentro l'area di lavoro. Write aggiunge due righelli, Cells dimensioni delle righe/colonne e adattamento al doppio clic, Slides un tema classico e note, Folio font CJK. Avanzato apre una copia in un editor LibreOffice dedicato, incluso nell'installer.
 
